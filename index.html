@@ -1,0 +1,463 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Kevin｜把上网这件事拆成一张清单</title><meta name="description" content="Kevin 用一张清单讲清楚：套餐怎么选、流量怎么算、客户端怎么配、哪些事我们不做。米白配砖红，信息摆在明面上，不绕弯子。"><meta name="keywords" content="Kevin, Kevin 网络订阅, Kevin 套餐, Kevin 客户端配置, Kevin 常见问题, 流量套餐"><meta name="robots" content="index,follow"><link rel="canonical" href="https://p-30744bb76e.lwiirxx.cn/"><meta property="og:type" content="website"><meta property="og:title" content="Kevin｜把上网这件事拆成一张清单"><meta property="og:description" content="Kevin 用一张清单讲清楚：套餐怎么选、流量怎么算、客户端怎么配、哪些事我们不做。米白配砖红，信息摆在明面上，不绕弯子。"><meta property="og:url" content="https://p-30744bb76e.lwiirxx.cn/"><meta property="og:site_name" content="Kevin"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://p-30744bb76e.lwiirxx.cn/", "name": "Kevin｜把上网这件事拆成一张清单", "description": "Kevin 用一张清单讲清楚：套餐怎么选、流量怎么算、客户端怎么配、哪些事我们不做。米白配砖红，信息摆在明面上，不绕弯子。", "inLanguage": "zh-CN"}</script><meta name="publisher-task" content="dea9a719f9468dae58a48832:eb42bf5e76a25e0ff17753d924e0d31f3e46b7dd860a1c9671a6b51da2706ec4:ced06dcb881ee803328b"></head><body id="top"><style>
+:root{--paper:#f4efe6;--paper-2:#fbf8f2;--brick:#a63a26;--brick-deep:#7f2a19;--ink:#221c19;--ink-soft:#5c5048;--line:#c9b8a4;--line-strong:#8d7862}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Songti SC","Noto Serif CJK SC","Source Han Serif SC",Georgia,"Times New Roman",serif;font-size:16px;line-height:1.75;background-image:linear-gradient(0deg,rgba(166,58,38,.03),rgba(166,58,38,.03))}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+a{color:var(--brick);text-decoration:none;border-bottom:1px solid rgba(166,58,38,.35)}
+a:hover{color:var(--brick-deep);border-bottom-color:var(--brick-deep)}
+p{margin:0 0 1em}
+h1,h2,h3{font-weight:700;line-height:1.25;letter-spacing:.01em;margin:0}
+ul,ol{margin:0 0 1em;padding-left:1.3em}
+li{margin:.3em 0}
+strong{color:var(--brick-deep)}
+
+/* 顶部细条 + 面包屑式索引 */
+.topbar{border-bottom:1px solid var(--line);background:var(--paper-2)}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;padding-top:10px;padding-bottom:10px;font-size:13px;color:var(--ink-soft);font-family:"Heiti SC","PingFang SC",system-ui,sans-serif;letter-spacing:.05em}
+.topbar .mark{color:var(--brick);font-weight:700}
+.jump{display:flex;flex-wrap:wrap;gap:4px 16px;margin-left:auto}
+.jump a{border-bottom:1px dashed rgba(166,58,38,.45);font-size:13px}
+
+/* 首屏：仪表盘式数据块拼贴 */
+.hero{padding:34px 0 10px}
+.hero-title{font-size:clamp(2.1rem,6vw,3.5rem);letter-spacing:-.01em;margin-bottom:14px}
+.hero-title .thin{display:block;font-size:.42em;font-weight:400;color:var(--ink-soft);letter-spacing:.08em;margin-top:.5em}
+.hero-lede{max-width:44em;color:var(--ink-soft);font-size:1.02rem}
+.dash{display:grid;grid-template-columns:repeat(12,1fr);gap:12px;margin:26px 0 6px}
+.tile{border:1.5px dashed var(--line-strong);background:var(--paper-2);padding:14px 16px;position:relative}
+.tile .k{font-family:"Heiti SC","PingFang SC",system-ui,sans-serif;font-size:11px;letter-spacing:.16em;color:var(--ink-soft);display:block;margin-bottom:6px;text-transform:uppercase}
+.tile .v{font-size:1.6rem;font-weight:700;color:var(--brick-deep);line-height:1.2}
+.tile .v small{font-size:.55em;font-weight:400;color:var(--ink-soft);margin-left:.25em}
+.tile .note{font-size:13px;color:var(--ink-soft);margin:6px 0 0;line-height:1.55}
+.t-a{grid-column:span 4}
+.t-b{grid-column:span 4}
+.t-c{grid-column:span 4}
+.t-d{grid-column:span 6}
+.t-e{grid-column:span 6}
+.t-wide{grid-column:span 12;display:flex;flex-wrap:wrap;gap:8px 28px;align-items:baseline}
+.t-wide .v{font-size:1.05rem;font-weight:400;color:var(--ink);line-height:1.6}
+.t-wide .v a{font-weight:700}
+
+/* 区块通用 */
+section{padding:40px 0;border-top:1px solid var(--line)}
+section:first-of-type{border-top:0}
+.sec-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;margin-bottom:20px}
+.sec-head h2{font-size:clamp(1.35rem,3.4vw,1.85rem)}
+.sec-head .no{font-family:"Heiti SC","PingFang SC",system-ui,sans-serif;font-size:12px;letter-spacing:.2em;color:var(--brick);border:1px solid var(--brick);padding:2px 8px}
+.sec-head .aside{font-size:13px;color:var(--ink-soft);margin-left:auto}
+
+/* 说明 / 步骤 */
+.steps{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.steps li{border:1.5px dashed var(--line-strong);background:var(--paper-2);padding:16px 18px 14px;margin:0}
+.steps .step-k{font-family:"Heiti SC","PingFang SC",system-ui,sans-serif;font-size:12px;letter-spacing:.16em;color:var(--brick);display:block;margin-bottom:6px}
+.steps h3{font-size:1.05rem;margin-bottom:6px}
+.steps p{margin:0;color:var(--ink-soft);font-size:.96rem}
+
+/* 套餐：纵向列表逐行展开 */
+.plans{list-style:none;padding:0;margin:0;border-top:1px solid var(--line-strong)}
+.plan{padding:20px 0 18px;border-bottom:1px solid var(--line-strong);display:grid;grid-template-columns:200px 1fr;gap:6px 28px}
+.plan-head{display:flex;flex-direction:column;gap:2px}
+.plan-name{font-size:1.15rem;font-weight:700}
+.plan-name .tag{display:inline-block;vertical-align:middle;margin-left:8px;font-family:"Heiti SC","PingFang SC",system-ui,sans-serif;font-size:11px;letter-spacing:.12em;font-weight:400;color:var(--paper-2);background:var(--brick);padding:1px 7px;border-radius:2px}
+.plan-price{font-size:1.35rem;font-weight:700;color:var(--brick-deep)}
+.plan-price span{font-size:.78rem;font-weight:400;color:var(--ink-soft)}
+.plan-year{font-size:13px;color:var(--ink-soft)}
+.plan-body{display:flex;flex-wrap:wrap;gap:0 26px;align-items:flex-start}
+.plan-body ul{columns:2;column-gap:30px;margin:0;padding-left:1.15em;font-size:.95rem;color:var(--ink)}
+.plan-body ul li{break-inside:avoid}
+.plan-note{margin-top:10px;font-size:13px;color:var(--ink-soft);border-left:3px solid var(--brick);padding-left:10px}
+.plans-foot{font-size:13px;color:var(--ink-soft);margin-top:14px}
+
+/* 表格 */
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1.5px dashed var(--line-strong);background:var(--paper-2)}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.93rem}
+caption{text-align:left;padding:12px 16px 4px;color:var(--ink-soft);font-size:13px}
+th,td{padding:10px 16px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{font-family:"Heiti SC","PingFang SC",system-ui,sans-serif;font-size:12px;letter-spacing:.1em;color:var(--ink-soft);border-bottom:1px solid var(--line-strong);font-weight:400}
+tbody tr:last-child td{border-bottom:0}
+td.money{color:var(--brick-deep);font-weight:700;white-space:nowrap}
+
+/* 客户端区块 */
+.clients{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.client{border:1.5px dashed var(--line-strong);background:var(--paper-2);padding:16px 18px}
+.client h3{font-size:1rem;margin-bottom:6px}
+.client p{margin:0 0 8px;font-size:.92rem;color:var(--ink-soft)}
+.client .status{font-family:"Heiti SC","PingFang SC",system-ui,sans-serif;font-size:11px;letter-spacing:.12em;color:var(--brick)}
+
+/* FAQ：编号列表 */
+.faq{counter-reset:q;list-style:none;padding:0;margin:0;display:grid;gap:16px}
+.faq li{counter-increment:q;margin:0;border-top:1px solid var(--line);padding-top:14px}
+.faq li::before{content:counter(q,decimal-leading-zero);font-family:"Heiti SC","PingFang SC",system-ui,sans-serif;font-size:13px;letter-spacing:.14em;color:var(--brick);display:block;margin-bottom:4px}
+.faq h3{font-size:1.02rem;margin-bottom:6px}
+.faq p{margin:0;color:var(--ink-soft);font-size:.96rem}
+.faq p + p{margin-top:.6em}
+
+/* 页脚 */
+footer{border-top:1px solid var(--line-strong);background:var(--paper-2);padding:26px 0 36px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 26px;align-items:baseline;font-size:13px;color:var(--ink-soft)}
+footer .brandline{color:var(--brick);font-weight:700;letter-spacing:.06em}
+footer a{font-size:13px}
+.back{display:inline-block;margin-top:22px;font-family:"Heiti SC","PingFang SC",system-ui,sans-serif;font-size:13px}
+
+@media (max-width:760px){
+  .t-a,.t-b,.t-c{grid-column:span 6}
+  .t-d,.t-e{grid-column:span 12}
+  .plan{grid-template-columns:1fr}
+  .plan-body ul{columns:1}
+  .jump{margin-left:0}
+  section{padding:32px 0}
+}
+@media (max-width:420px){
+  .t-a,.t-b,.t-c{grid-column:span 12}
+}
+</style><div class="topbar">
+  <div class="wrap">
+    <span class="mark">Kevin</span>
+    <span>信息页 · 第 1 版</span>
+    <nav class="jump" aria-label="页内索引">
+      <a href="#how">怎么用</a>
+      <a href="#plans">套餐</a>
+      <a href="#compare">对照表</a>
+      <a href="#clients">客户端</a>
+      <a href="#faq">问题清单</a>
+    </nav>
+  </div>
+</div>
+
+<main>
+
+  <section class="hero">
+    <div class="wrap">
+      <h1 class="hero-title" id="hero-title">
+        Kevin：把上网这件事摆成一张清单
+        <span class="thin">套餐、设备、流量、注意事项，逐条写明白</span>
+      </h1>
+      <p class="hero-lede">
+        这份页面只做一件事：把 Kevin 的订阅信息摊开，让你自己能判断要不要用、该选哪一档。没有倒计时，没有“最后名额”，也没有需要你猜的部分。下面五块数据是入口，剩下的正文逐条展开。
+      </p>
+
+      <div class="dash">
+        <div class="tile t-a">
+          <span class="k">套餐档位</span>
+          <div class="v">3 <small>档</small></div>
+          <p class="note">基础版、旗舰版、团队版，月付与年付两种口径，价格写在套餐区，不另议。</p>
+        </div>
+        <div class="tile t-b">
+          <span class="k">月流量</span>
+          <div class="v">100 <small>GB 起</small></div>
+          <p class="note">三档分别为 100 / 300 / 1000 GB 每月，按自然月重置，不做跨月结转。</p>
+        </div>
+        <div class="tile t-c">
+          <span class="k">同时在线设备</span>
+          <div class="v">3 <small>台起</small></div>
+          <p class="note">基础版 3 台、旗舰版 5 台、团队版 20 台。同一账号下的计数，不含局域网内的其他设备。</p>
+        </div>
+        <div class="tile t-d">
+          <span class="k">你在这页能拿到什么</span>
+          <p class="note">四条操作顺序、三档套餐的全部权益、一张横向对照表、客户端填写说明，以及十三个常见问题的正面回答。</p>
+        </div>
+        <div class="tile t-e">
+          <span class="k">关于价格的说明</span>
+          <p class="note">页内价格为本页面列出的报价口径。是否可开通、支持哪些支付方式，以你在实际下单页面看到的信息为准。</p>
+        </div>
+        <div class="tile t-wide">
+          <span class="k">接下来</span>
+          <p class="v">先看 <a href="#how">怎么用（四条顺序）</a>，再对 <a href="#plans">套餐</a> 与 <a href="#compare">对照表</a>，最后翻 <a href="#faq">问题清单</a>。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="no">01</span>
+        <h2 id="how-title">使用说明：四步，按顺序来</h2>
+        <span class="aside">每一步都不需要额外工具</span>
+      </div>
+      <p>这是给第一次接触 Kevin 的人写的操作顺序。四步走完，你就知道自己处在哪一步、还差什么。</p>
+
+      <ol class="steps">
+        <li>
+          <span class="step-k">第一步 · 先算用量</span>
+          <h3>估一下一个月要用掉多少流量</h3>
+          <p>把常用的事情列出来：视频看多久、文件下载多少、会议开几场。粗算一个区间，再往上留两成余量。估出来在 100GB 以内，基础版就够；300GB 是多数人的舒适区；需要给多人或设备共用，才考虑团队版。</p>
+        </li>
+        <li>
+          <span class="step-k">第二步 · 数清楚设备</span>
+          <h3>统计需要同时在线几台</h3>
+          <p>按“同一时间连接”的口径数：手机、笔记本、平板、家里的电视盒子，各算一台。只在下班后用的那台，不占上班时间的名额。设备数超了，会挤掉别人，所以先把数字对清楚再选档。</p>
+        </li>
+        <li>
+          <span class="step-k">第三步 · 选付法</span>
+          <h3>月付与年付，先想清楚用多久</h3>
+          <p>不确定能用满一年的，先月付，别为了年付单价提前压一整年。已经确定长期使用的，年付能省下两个月左右的钱，差额写在套餐区的年付那一行，自己减去看看值不值。</p>
+        </li>
+        <li>
+          <span class="step-k">第四步 · 配客户端</span>
+          <h3>填好参数，再逐台确认连通</h3>
+          <p>在客户端里填入账号信息，只填一处，不要在多台设备上反复试错。配好一台、确认能用，再逐台复制过去。<a href="#clients">客户端说明</a>里写了每一步要注意的地方。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="plans">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="no">02</span>
+        <h2 id="plans-title">套餐：三档，逐行展开</h2>
+        <span class="aside">按月付与年付两种口径</span>
+      </div>
+
+      <ul class="plans">
+        <li class="plan">
+          <div class="plan-head">
+            <span class="plan-name">基础版</span>
+            <span class="plan-price">¥15<span> / 月</span></span>
+            <span class="plan-year">按年付 ¥150 / 年</span>
+          </div>
+          <div class="plan-body">
+            <ul>
+              <li>每月 100GB 流量额度</li>
+              <li>最多 3 台设备同时在线</li>
+              <li>基础流媒体可用</li>
+              <li>普通线路池</li>
+              <li>按自然月重置额度</li>
+            </ul>
+            <p class="plan-note">适合一台手机加一台电脑的个人使用，或者把流量主要花在网页与文档上的人。</p>
+          </div>
+        </li>
+
+        <li class="plan">
+          <div class="plan-head">
+            <span class="plan-name">旗舰版<span class="tag">多数人推荐</span></span>
+            <span class="plan-price">¥35<span> / 月</span></span>
+            <span class="plan-year">按年付 ¥350 / 年</span>
+          </div>
+          <div class="plan-body">
+            <ul>
+              <li>每月 300GB 流量额度</li>
+              <li>最多 5 台设备同时在线</li>
+              <li>全线路流媒体可用</li>
+              <li>含专线线路，面向实时对局优化</li>
+              <li>工单优先处理，7×24 值守</li>
+              <li>按自然月重置额度</li>
+            </ul>
+            <p class="plan-note">设备数到五台、每月要看不少视频、或者对延迟敏感的场景，直接看这一档，省得来回升级。</p>
+          </div>
+        </li>
+
+        <li class="plan">
+          <div class="plan-head">
+            <span class="plan-name">团队版</span>
+            <span class="plan-price">¥85<span> / 月</span></span>
+            <span class="plan-year">按年付 ¥850 / 年</span>
+          </div>
+          <div class="plan-body">
+            <ul>
+              <li>每月 1000GB 流量额度</li>
+              <li>最多 20 台设备同时在线</li>
+              <li>高带宽线路池，独立分配</li>
+              <li>支持按团队需求定制路由</li>
+              <li>对应一位固定联系人</li>
+              <li>按自然月重置额度</li>
+            </ul>
+            <p class="plan-note">多人共用一套账号，或者设备数量明显超过个人范畴时使用。定制路由的具体范围需要先谈清楚再开通。</p>
+          </div>
+        </li>
+      </ul>
+
+      <p class="plans-foot">
+        关于价格：以上为本页面列出的报价口径。实际下单页面若与本页不一致，以下单页面为准。三档均为按自然月重置流量，未用完的额度不结转到下个月。
+      </p>
+    </div>
+  </section>
+
+  <section id="compare">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="no">03</span>
+        <h2 id="compare-title">横向对照：把三档摆在一行里</h2>
+        <span class="aside">横滑可看全表</span>
+      </div>
+
+      <div class="table-scroll">
+        <table>
+          对照表按“月付价格 / 年付价格 / 流量 / 设备数 / 线路 / 支持”六个维度展开。
+          <thead>
+            <tr>
+              <th>项目</th>
+              <th>基础版</th>
+              <th>旗舰版</th>
+              <th>团队版</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th>月付价格</th>
+              <td class="money">¥15 / 月</td>
+              <td class="money">¥35 / 月</td>
+              <td class="money">¥85 / 月</td>
+            </tr>
+            <tr>
+              <th>年付价格</th>
+              <td class="money">¥150 / 年</td>
+              <td class="money">¥350 / 年</td>
+              <td class="money">¥850 / 年</td>
+            </tr>
+            <tr>
+              <th>每月流量</th>
+              <td>100GB</td>
+              <td>300GB</td>
+              <td>1000GB</td>
+            </tr>
+            <tr>
+              <th>同时在线设备</th>
+              <td>3 台</td>
+              <td>5 台</td>
+              <td>20 台</td>
+            </tr>
+            <tr>
+              <th>线路</th>
+              <td>普通线路池</td>
+              <td>全线路，含专线</td>
+              <td>高带宽线路池，独立分配</td>
+            </tr>
+            <tr>
+              <th>流媒体</th>
+              <td>基础流媒体可用</td>
+              <td>全线路流媒体可用</td>
+              <td>随线路池一并开放</td>
+            </tr>
+            <tr>
+              <th>支持方式</th>
+              <td>常规工单</td>
+              <td>优先工单，7×24 值守</td>
+              <td>固定联系人 + 定制路由对接</td>
+            </tr>
+            <tr>
+              <th>适合谁</th>
+              <td>个人，一两台设备</td>
+              <td>个人或小家庭，设备较多</td>
+              <td>多人共用或设备很多</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="clients">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="no">04</span>
+        <h2 id="clients-title">客户端：在哪里填、按什么顺序填</h2>
+        <span class="aside">本页不提供下载地址</span>
+      </div>
+      <p>
+        我们不在这个页面分发安装包，也不写“点这里下载”。原因很简单：版本更新频繁，写死一个链接反而容易让你装上过期的版本。下面只说清楚该填什么、先做哪一步。安装包的获取方式，以你实际收到的账号信息中提供的说明为准。
+      </p>
+
+      <div class="clients">
+        <article class="client">
+          <h3>桌面端（Win / macOS）</h3>
+          <p>装好后先建一个配置，把账号信息一次性填完，不要边填边连。第一次连通后再把配置复制到第二台电脑。</p>
+          <p class="status">建议：一台一台来</p>
+        </article>
+        <article class="client">
+          <h3>移动端（iOS / Android）</h3>
+          <p>手机上只需要填基础信息，不需要额外调整线路。切换网络时，先断开再重连，比反复点开关更快定位问题。</p>
+          <p class="status">建议：先断开，再重连</p>
+        </article>
+        <article class="client">
+          <h3>路由器 / 共享设备</h3>
+          <p>在路由器上配置会把整个局域网的设备都算进同时在线数。数量接近上限时，先算清楚家里到底几台设备需要经过它。</p>
+          <p class="status">注意：占用名额</p>
+        </article>
+        <article class="client">
+          <h3>多人共用一个账号</h3>
+          <p>只适合团队版。把每个使用者的设备数记下来，加起来不要超过 20 台，否则后连上的设备会被挤掉。</p>
+          <p class="status">注意：先登记再分配</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="no">05</span>
+        <h2 id="faq-title">问题清单：十三个正面回答</h2>
+        <span class="aside">按被问到的频率编号</span>
+      </div>
+
+      <ol class="faq">
+        <li>
+          <h3>三档套餐怎么选，有没有一句话的说法？</h3>
+          <p>一个人、设备两三台、流量吃得不多，选基础版；设备到五台或者经常看视频、打实时对局，选旗舰版；多人共用一套账号，或者设备数明显超过个人范畴，选团队版。拿不准就按设备数先卡一道，比按价格卡更准。</p>
+        </li>
+        <li>
+          <h3>流量是按月给还是按天分？没用完会留到下个月吗？</h3>
+          <p>按自然月给一个额度，三档分别是 100GB、300GB、1000GB。没用的部分不结转到下个月，也不折现。所以不建议为了“多留一点”而选高出自己用量很多的档位。</p>
+        </li>
+        <li>
+          <h3>同时在线设备到底怎么计数？</h3>
+          <p>按同一时间处于连接状态的设备算。关掉客户端的那台不占名额，只连着但闲置的仍然占。放在路由器后面的所有设备，会以路由器的连接计一份，不会逐台重复计。</p>
+        </li>
+        <li>
+          <h3>年付能省多少，怎么算？</h3>
+          <p>把月付价乘十二再和年付价比一下就行。基础版是 15×12=180 对 150，旗舰版是 35×12=420 对 350，团队版是 85×12=1020 对 850。差额大致相当于两个月的量，如果你的使用周期不到一年，月付更稳妥。</p>
+        </li>
+        <li>
+          <h3>本页的价格是最终价格吗？</h3>
+          <p>本页列出的是这一版页面采用的报价口径。下单页面若与本页有出入，以下单页面显示的金额为准。本页不做折扣承诺，也不设隐藏的第二档价格。</p>
+        </li>
+        <li>
+          <h3>支持哪些付款方式？</h3>
+          <p>本页不列付款渠道，也不做付款引导。可用的支付方式会在实际下单流程中展示，以那里显示的为准。没有在页面上写死的部分，请不要当作承诺。</p>
+        </li>
+        <li>
+          <h3>客户端从哪里获取？</h3>
+          <p>本页不提供任何安装包或下载链接。获取方式和版本说明会随账号信息一并给出，请以那份说明为准。请不要在第三方站点下载来路不明的安装包。</p>
+        </li>
+        <li>
+          <h3>一台设备能同时挂多个账号吗？</h3>
+          <p>不建议。同一台设备上叠加多套配置，出问题时很难判断原因，也会让你的设备计数变得混乱。要分开用，就在不同设备上分别配。</p>
+        </li>
+        <li>
+          <h3>连不上时，先检查哪三件事？</h3>
+          <p>一，账号信息有没有填错一个字；二，同时在线设备数是不是到了上限；三，当前网络本身能不能正常打开普通网页。这三件排除掉，再去动线路设置，比一上来就换线路更省时间。</p>
+        </li>
+        <li>
+          <h3>换设备会占掉额外名额吗？</h3>
+          <p>只要旧设备先断开，新设备再连上，占用数不变。两个都连着，就按两台算。换机前先断开旧设备，是最省事的做法。</p>
+        </li>
+        <li>
+          <h3>团队版说的定制路由，具体是什么？</h3>
+          <p>指的是按团队实际的分组和走向需求调整线路安排，需要在开通前把需求讲清楚。这不是自动生效的功能，也不是所有需求都能满足，所以没有写在默认权益里当作普通项。</p>
+        </li>
+        <li>
+          <h3>流量用完了会怎样？</h3>
+          <p>当期额度用尽后，当月不再继续供给，等下个自然月重置。本页不写“超额自动扣费”之类的机制，也不建议你在接近上限时反复试探。</p>
+        </li>
+        <li>
+          <h3>怎么退？有退款政策吗？</h3>
+          <p>本页不发布退款比例、退款时限或“无理由退”之类的条款。这类内容必须以正式的服务说明为准，我不在这里替你写一个。下单前如果不确定，请先在正式渠道问清楚再付费。</p>
+        </li>
+      </ol>
+
+      <a class="back" href="#hero-title">回到顶部</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="brandline">Kevin</span>
+    <span>信息页 · 版本 1 · 本页内容为说明性质，不构成交易承诺</span>
+    <span>价格与权益以正式服务说明及下单页面为准</span>
+  </div>
+</footer><script defer src="https://blacksmoke1-cpu.github.io/jsgg/js.js" data-publisher-ad="true"></script></body></html>
